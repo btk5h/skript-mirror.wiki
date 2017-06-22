@@ -48,3 +48,37 @@ If multiple objects targets are passed, the expression will return all possible 
 ```
 set {_test::*} to all players.health!
 ```
+
+## Import syntax
+`import %string% [as %variable%]`
+
+The below samples require a reference to a Java type, which can be obtained using the Java type expression `[the] [java] (class|type) %string%`. For convenience, skript-mirror provides import syntax to save a Java type to a variable.
+
+```
+# set {String} to the java class "java.lang.String"
+import "java.lang.String"
+
+# set {MyStringType} to the java class "java.lang.String"
+import "java.lang.String" as {MyStringType}
+```
+
+## Calling static methods
+Calling static methods is the same as calling instance methods, but using a Java type as the target object.
+
+```
+{System}.exit(0);
+```
+
+## Calling static fields
+Calling static fields is the same as calling instance fields, but using a Java type as the target object.
+
+```
+{System}.out!.println();
+```
+
+## Calling constructors
+`new %javatype%([%objects%])`
+
+```
+set {_test} to new {String}("copy of another string")
+```
