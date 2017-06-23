@@ -14,7 +14,7 @@ Arguments may be passed within the brackets.
 set {_test} to "test".charAt(1)
 ```
 
-If you want to execute a method without using as an expression (you're calling the method as an effect), you have to end the line with a semicolon.
+If you want to execute a method without using as an expression (you're calling the method as an effect), you must end the line with a semicolon.
 
 ```
 player.setDisplayName("Notch");
