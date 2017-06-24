@@ -17,4 +17,4 @@ set player..{_someField}! to {_test}
 ```
 
 ## Calling constructors
-Because Java classes are already expressions, constructors may already be called dynamically.
+Because Java classes are expressions, constructors may already be called dynamically.
