@@ -40,7 +40,7 @@ delete player.conversationTracker!
 ## Import syntax
 `import %string% [as %variable%]`
 
-The below samples require a reference to a Java type, which can be obtained using the Java type expression `[the] [java] (class|type) %string%`. For convenience, skript-mirror provides import syntax to save a Java type to a variable.
+The below samples require a reference to a Java type, which can be obtained using the Java type expression `[the] ([java] class|java[ ]type) %string%`. For convenience, skript-mirror provides import syntax to save a Java type to a variable.
 
 ```
 # set {String} to the java class "java.lang.String"
