@@ -2,7 +2,7 @@ By default, skript-mirror will emit warnings whenever a Java call does not compl
 
 ```
 message "%try {Math}.max("")%" # ignores a warning about incorrect argument types
-message try {Math}.max(1, 2)   # ignores a warning about incorrect
+message try {Math}.max(1, 2)   # ignores a warning about inconvertible return types
 try me.invalidMethod();        # ignores a warning about a non-existent method
 ```
 
