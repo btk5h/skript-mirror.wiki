@@ -15,7 +15,7 @@ For example:
 effect greet the world:
   broadcast "Hello, world!"
 ```
-This creates a custom effect `greet the world` that broadcasts "Hello, world"
+This creates a custom effect `greet the world` that broadcasts "Hello, world!"
 
 The syntax may use any pattern elements that Skript uses, even nested expressions:
 ```
