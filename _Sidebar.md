@@ -7,3 +7,5 @@
 [[Suppressing warnings]]
 
 [[Dynamically calling Java code]]
+
+[[Creating custom syntax]]
