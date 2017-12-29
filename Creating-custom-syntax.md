@@ -40,3 +40,40 @@ effect greet [the] world slowly:
   broadcast "World"
   continue
 ```
+For custom effects, having a `continue` is only necessary for delayed effects.
+
+## Creating custom expressions
+Custom expressions are created in a similar way. Expressions must always `continue`, optionally with a return value.
+```
+get expression <syntax>:
+  # code
+  continue <return value>
+```
+This is an expression that always returns 6.28.
+```
+get expression tau:
+  continue 6.28
+```
+If an expression always has the possibility of returning multiple values, it must be defined as such:
+```
+get plural expression %number% random numbers:
+  loop expression-1 times:
+    add 4 to {_output::*}
+  continue {_output::*}
+```
+In some cases, you will have an expression that returns multiple values if multiple values are passed to it and only a single value if a single value is passed to it. You may prefix that parameter with a `$` to indicate that its amount determines whether the expression may return multiple values.
+```
+get expression just %$strings%:
+  continue expressions-1
+
+# allows you to write both
+set {single} to just "a single value"
+set {multiple::*} to just "many", "different", "values"
+```
+There is also a shortcut for writing property expressions in the form of `[the] <what> of %$type%"` and `%$type%'[s] <what>`. The expression passed to `%type%` is always stored in `expression-1` and any expressions in `<what>` are stored in the subsequent expressions.
+```
+# [the] charisma of %player%
+# %player%'[s] charisma
+get player property charisma:
+  continue {charisma::%expression-1%}
+```
