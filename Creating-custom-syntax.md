@@ -84,5 +84,6 @@ There is also a shortcut for writing property expressions in the form of `[the] 
 # [the] charisma of %player%
 # %player%'[s] charisma
 player property charisma:
-  return {charisma::%expression-1%}
+  get:
+    return {charisma::%expression-1%}
 ```
